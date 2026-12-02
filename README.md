@@ -1,5 +1,5 @@
-# Juan Martos Cuevas
-[mrtz.app](https://www.mrtz.app)
+# Juan Martos Cuevas - [mrtz.app](https://www.mrtz.app)
+
 
 
 ---
@@ -44,6 +44,7 @@
 | **PodDeck** | AirPods battery and status in the Windows system tray. | [Repo](https://github.com/juanmmm21/PodDeck) |
 | **biblio-search** | Turn research questions from any discipline (SPC, PICO or free concepts) into rigorous, reproducible search strategies: thesaurus headings plus free text, automatic database choice with reasons, and PubMed search. | [Repo](https://github.com/juanmmm21/biblio-search) |
 | **infraping** | Self-hosted uptime monitoring in a single Go binary: HTTP, TCP, TLS and DNS checks, alerts to Telegram, Discord, Slack, ntfy or webhooks, and a public status page. | [Repo](https://github.com/juanmmm21/infraping) |
+| **rvscope** | RISC-V simulator in the browser: assembler, single-cycle and pipelined cores with an animated datapath, memory, cache and an instruction reference | [Repo](https://github.com/juanmmm21/rvscope) |
 
 
 ---
