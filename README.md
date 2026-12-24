@@ -224,4 +224,35 @@
 | :--- | :--- | :---: |
 | **nanosql** | Embeddable SQL engine with CLI/REPL and a Python driver, assembling from-scratch storage, transaction, query, and consensus engines. | [Repo](https://github.com/juanmmm21/nanosql) |
 
+---
+
+## Vitrine Computer
+
+### Machine
+
+| Project | Description | Repository |
+| :--- | :--- | :---: |
+| **rv64-machine** | RV64 computer in Rust, complete enough to boot an operating system: privilege modes, Sv39 paging, traps, disk, and network. | [Repo](https://github.com/juanmmm21/rv64-machine) |
+
+### Operating System
+
+| Project | Description | Repository |
+| :--- | :--- | :---: |
+| **rv64-kernel** | Operating system kernel in Rust with virtual memory, preemptive multitasking, a file system, and networking, running on rv64-machine and QEMU. | [Repo](https://github.com/juanmmm21/rv64-kernel) |
+| **journaled-filesystem** | Journaled file system built from scratch in Rust to survive a power cut halfway through a write. | [Repo](https://github.com/juanmmm21/journaled-filesystem) |
+| **tcpip-stack** | From-scratch TCP/IP stack in Rust covering ARP, IPv4, ICMP ping, and TCP. | [Repo](https://github.com/juanmmm21/tcpip-stack) |
+
+### Compiler and Programs
+
+| Project | Description | Repository |
+| :--- | :--- | :---: |
+| **c-subset-compiler** | Compiler for a subset of C that targets RV64 and runs inside the Vitrine computer. | [Repo](https://github.com/juanmmm21/c-subset-compiler) |
+| **rv64-userland** | Programs of the Vitrine computer: shell, core utilities, text editor, Snake, chat, and file server. | [Repo](https://github.com/juanmmm21/rv64-userland) |
+
+### Flagship Application
+
+| Project | Description | Repository |
+| :--- | :--- | :---: |
+| **vitrine** | Computer built from scratch that boots in the browser: write a C program, compile it, and run it while looking inside the processor, memory, disk, and network. | [Repo](https://github.com/juanmmm21/vitrine) |
+
 [Email](mailto:martoscuevasjuan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/juan-martos-cuevas-071019354/)
