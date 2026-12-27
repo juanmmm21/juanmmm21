@@ -46,6 +46,7 @@
 | **infraping** | Self-hosted uptime monitoring in a single Go binary: HTTP, TCP, TLS and DNS checks, alerts to Telegram, Discord, Slack, ntfy or webhooks, and a public status page. | [Repo](https://github.com/juanmmm21/infraping) |
 | **rvscope** | RISC-V simulator in the browser: assembler, single-cycle and pipelined cores with an animated datapath, memory, cache and an instruction reference | [Repo](https://github.com/juanmmm21/rvscope) |
 | **mitosis** | Hypervisor written from scratch in Rust on KVM: it boots Linux in about 40 ms and clones running machines in about 4 ms, so several coding agents can try the same task, each locked in its own copy. | [Repo](https://github.com/juanmmm21/mitosis) |
+| **dejavu** | Runs a Linux program unchanged and takes its thread order, clock and random numbers from a seed: it finds the seed that breaks your tests and repeats that run step by step. | [Repo](https://github.com/juanmmm21/dejavu) |
 
 
 ---
