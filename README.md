@@ -50,6 +50,7 @@
 | **keepsake** | Encrypted, deduplicated backups for Linux and macOS in Rust: content-defined chunking, client-side encryption and storage in a local folder, over SFTP or in S3. | [Repo](https://github.com/juanmmm21/keepsake) |
 | **mitosis** | Hypervisor written from scratch in Rust on KVM: it boots Linux in about 40 ms and clones running machines in about 4 ms, so several coding agents can try the same task, each locked in its own copy. | [Repo](https://github.com/juanmmm21/mitosis) |
 | **dejavu** | Runs a Linux program unchanged and takes its thread order, clock and random numbers from a seed: it finds the seed that breaks your tests and repeats that run step by step. | [Repo](https://github.com/juanmmm21/dejavu) |
+| **partsmith** | A chat workshop for 3D-printable parts: your AI writes them as parametric CadQuery code, a sandbox builds them, and each part is measured before you see it. | [Repo](https://github.com/juanmmm21/partsmith) |
 
 
 ---
