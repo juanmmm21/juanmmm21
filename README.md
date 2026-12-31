@@ -51,6 +51,7 @@
 | **mitosis** | Hypervisor written from scratch in Rust on KVM: it boots Linux in about 40 ms and clones running machines in about 4 ms, so several coding agents can try the same task, each locked in its own copy. | [Repo](https://github.com/juanmmm21/mitosis) |
 | **dejavu** | Runs a Linux program unchanged and takes its thread order, clock and random numbers from a seed: it finds the seed that breaks your tests and repeats that run step by step. | [Repo](https://github.com/juanmmm21/dejavu) |
 | **partsmith** | A chat workshop for 3D-printable parts: your AI writes them as parametric CadQuery code, a sandbox builds them, and each part is measured before you see it. | [Repo](https://github.com/juanmmm21/partsmith) |
+| **marionette** | Robot simulator written from scratch in Rust, physics and training included: robots learn on their own to walk, hop and handle things, and then do it in the browser. | [Repo](https://github.com/juanmmm21/marionette) |
 
 
 ---
